@@ -15,7 +15,7 @@ This repo tracks my hands-on learning: CTFs, labs, and notes.
 ## Writeups
 
 ### Advent of Cyber 2026
-| |
+|https://github.com/nitya-raghuwanshi/ctf-writeups/blob/main/Advent%20of%20cyber%202026 |
 
 ### picoCTF
 | Challenge | Category | Writeup |
