@@ -15,7 +15,7 @@ This repo tracks my hands-on learning: CTFs, labs, and notes.
 ## Writeups
 
 ### Advent of Cyber 2026
-| 8 | Behind Every Door | [Day 08](Adventofcyber_day08.md) |
+| 8 | Behind Every Door | [Day 08](advent-of-cyber-2026/day-08.md) |
 | 9 | Next Door Neighbour | [Day 09](advent-of-cyber-2026/day-09.md) |
 
 ### picoCTF
