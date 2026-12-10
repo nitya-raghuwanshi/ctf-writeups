@@ -15,7 +15,8 @@ This repo tracks my hands-on learning: CTFs, labs, and notes.
 ## Writeups
 
 ### Advent of Cyber 2026
-|https://github.com/nitya-raghuwanshi/ctf-writeups/blob/main/Advent%20of%20cyber%202026 |
+| 8 | Behind Every Door | [Day 08](Adventofcyber_day08.md) |
+| 9 | Next Door Neighbour | [Day 09](advent-of-cyber-2026/day-09.md) |
 
 ### picoCTF
 | Challenge | Category | Writeup |
