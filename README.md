@@ -19,6 +19,7 @@ This repo tracks my hands-on learning: CTFs, labs, and notes.
 | 9 | Next Door Neighbour | [Day 09](advent-of-cyber-2026/day-09.md) |
 | 10 | Let Myself in | [Day 09](advent-of-cyber-2026/day-10.md) |
 | 11 | Say the magic words | [Day 09](advent-of-cyber-2026/day-11.md) |
+| 12 | Last Cookie Standing| [Day 09](advent-of-cyber-2026/day-12.md) |
 
 
 
