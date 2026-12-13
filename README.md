@@ -17,9 +17,9 @@ This repo tracks my hands-on learning: CTFs, labs, and notes.
 ### Advent of Cyber 2026
 | 8 | Behind Every Door | [Day 08](advent-of-cyber-2026/day-08.md) |
 | 9 | Next Door Neighbour | [Day 09](advent-of-cyber-2026/day-09.md) |
-| 10 | Let Myself in | [Day 09](advent-of-cyber-2026/day-10.md) |
-| 11 | Say the magic words | [Day 09](advent-of-cyber-2026/day-11.md) |
-| 12 | Last Cookie Standing| [Day 09](advent-of-cyber-2026/day-12.md) |
+| 10 | Let Myself in | [Day 10](advent-of-cyber-2026/day-10.md) |
+| 11 | Say the magic words | [Day 11](advent-of-cyber-2026/day-11.md) |
+| 12 | Last Cookie Standing| [Day 12](advent-of-cyber-2026/day-12.md) |
 
 
 
