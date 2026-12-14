@@ -9,7 +9,7 @@ This repo tracks my hands-on learning: CTFs, labs, and notes.
 | Platform | Status |
 |---|---|
 | TryHackMe: Advent of Cyber 2026 | In progress |
-| OverTheWire Bandit | Not started |
+| OverTheWire Bandit | In Progress |
 | picoCTF | In progress |
 
 ## Writeups
@@ -20,6 +20,7 @@ This repo tracks my hands-on learning: CTFs, labs, and notes.
 | 10 | Let Myself in | [Day 10](advent-of-cyber-2026/day-10.md) |
 | 11 | Say the magic words | [Day 11](advent-of-cyber-2026/day-11.md) |
 | 12 | Last Cookie Standing| [Day 12](advent-of-cyber-2026/day-12.md) |
+| 13 | Neighbourhood Watch| [Day 13](advent-of-cyber-2026/day-13.md) |
 
 
 
