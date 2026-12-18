@@ -22,11 +22,16 @@ This repo tracks my hands-on learning: CTFs, labs, and notes.
 | 12 | Last Cookie Standing| [Day 12](advent-of-cyber-2026/day-12.md) |
 | 13 | Neighbourhood Watch| [Day 13](advent-of-cyber-2026/day-13.md) |
 | 14 | The Pickpocket| [Day 14](advent-of-cyber-2026/day-14.md) |
+| 15 | Who Turned Out the lights| [Day 15](advent-of-cyber-2026/day-15.md) |
+| 16 | Footprints in the snow| [Day 16](advent-of-cyber-2026/day-16.md) |
 
 ### OverTheWire Bandit
 |1||Level0-1| [LevelO-1](overthewire-bandit/level0-1.md) |
 |2||Level1-2| [Level1-2](overthewire-bandit/level1-2.md) |
 |3||Level2-3| [Level2-3](overthewire-bandit/level2-3.md) |
+|4||level3-4| [Level3-4](overthewire-bandit/level3-4.md) |
+|5||level4-5| [Level4-5](overthewire-bandit/level4-5.md) |
+|6||level5-6| [level5-6](overthewire-bandit/level5-6.md) |
 
 ### picoCTF
 | Challenge | Category | Writeup |
