@@ -24,6 +24,8 @@ This repo tracks my hands-on learning: CTFs, labs, and notes.
 | 14 | The Pickpocket| [Day 14](advent-of-cyber-2026/day-14.md) |
 | 15 | Who Turned Out the lights| [Day 15](advent-of-cyber-2026/day-15.md) |
 | 16 | Footprints in the snow| [Day 16](advent-of-cyber-2026/day-16.md) |
+| 17 | Unwrap the evidence| [Day 17](advent-of-cyber-2026/day-17.md) |
+| 18 | Homemade| [Day 18](advent-of-cyber-2026/day-18.md) |
 
 ### OverTheWire Bandit
 |1||Level0-1| [LevelO-1](overthewire-bandit/level0-1.md) |
