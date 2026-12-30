@@ -26,6 +26,11 @@ This repo tracks my hands-on learning: CTFs, labs, and notes.
 | 16 | Footprints in the snow| [Day 16](advent-of-cyber-2026/day-16.md) |
 | 17 | Unwrap the evidence| [Day 17](advent-of-cyber-2026/day-17.md) |
 | 18 | Homemade| [Day 18](advent-of-cyber-2026/day-18.md) |
+| 19 | Battle plan| [Day 19](advent-of-cyber-2026/day-19.md) |
+| 20 | Casing the joint| [Day 20](advent-of-cyber-2026/day-20.md) |
+| 21 | Top of the stairs| [Day 21](advent-of-cyber-2026/day-21.md) |
+| 22 | Booby trapped invite| [Day 22](advent-of-cyber-2026/day-22.md) |
+| 23 | IAM home alone| [Day 123](advent-of-cyber-2026/day-23.md) |
 
 ### OverTheWire Bandit
 |1||Level0-1| [LevelO-1](overthewire-bandit/level0-1.md) |
