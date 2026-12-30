@@ -40,6 +40,8 @@ This repo tracks my hands-on learning: CTFs, labs, and notes.
 |5||level4-5| [Level4-5](overthewire-bandit/level4-5.md) |
 |6||level5-6| [level5-6](overthewire-bandit/level5-6.md) |
 |7||level6-7| [level6-7](overthewire-bandit/level6-7.md) |
+|8||level7-8| [level7-8](overthewire-bandit/level7-8.md) |
+|9||level8-9| [level8-9](overthewire-bandit/level8-9.md) |
 
 ### picoCTF
 | Challenge | Category | Writeup |
